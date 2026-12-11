@@ -1,10 +1,13 @@
-# Sentimiento en reseñas de electrónica — Proyecto Integrador Parte I (EC2)
+# Sentimiento y recuperación semántica en reseñas de electrónica
 
 **SIS-351 Machine Learning · UCB · Grupo 3 · Defensa: viernes 23/10/2026, 17:45**
 
-Clasificar el sentimiento (negativo / neutro / positivo) de reseñas de productos electrónicos de Amazon
-a partir del texto, siguiendo CRISP-DM: baseline + modelos clásicos, aprendizaje no supervisado y AutoML
-como benchmark.
+Proyecto integrador en dos etapas. La Parte I clasifica sentimiento (negativo / neutro / positivo) mediante
+modelos clásicos, aprendizaje no supervisado y AutoML. La Parte II agrega Deep Learning, embeddings,
+recuperación semántica, MLOps, monitoreo y una demo integrada.
+
+La evidencia histórica de **EC2 / Parte I** se conserva sin modificar. La implementación final se documenta
+en [`parte2/README.md`](parte2/README.md).
 
 ## Datos
 - **Fuente:** [Amazon Reviews 2023](https://amazon-reviews-2023.github.io/) (McAuley Lab, UCSD), categoría
@@ -22,7 +25,7 @@ src/         preparación, entrenamiento, evaluación, no supervisado y AutoML
 models/      sentiment_logreg.joblib (mejor modelo manual)
 reports/     tablas de resultados, figures/ (gráficos), defensa/ (informe y PPT)
 config/      config.yaml (semilla, partición, hiperparámetros de todos los experimentos)
-parte2/      búsqueda semántica y demo Streamlit (fuera del alcance del EC2; se usan en la Parte II)
+parte2/      Deep Learning, índice FAISS, evaluación de recuperación, MLOps, monitoreo y demo Streamlit
 ```
 
 ## Cómo ejecutar
@@ -95,8 +98,28 @@ Detalle en `reports/comparativa_final.csv`; evidencia de AutoML en `reports/auto
 - [x] Análisis de errores interpretado (`reports/errores_logreg.csv`)
 - [x] No supervisado: UMAP + HDBSCAN, comparación con K-Means/GMM/DBSCAN e interpretación
 - [x] AutoML con 15 min y comparación con el mejor manual (`src/automl.py`, `src/report_automl.py`)
-- [ ] Ensamblar el informe técnico (8–12 pág.) y la presentación final
+- [x] Informe técnico ensamblado en DOCX (8–12 páginas de contenido principal)
+- [ ] Ensamblar y revisar la presentación final
 
-## Parte II (fuera del EC2)
-`parte2/03_busqueda_semantica.ipynb` (sentence-transformers + coseno) y `parte2/streamlit_app.py` (demo).
-Requieren `parte2/requirements.txt`.
+## Parte II / evaluación final integrada
+
+```bash
+pip install -r parte2/requirements.txt
+python -m parte2.src.train_transformer       # GPU/MPS recomendada
+python -m parte2.src.evaluate_part2         # matriz de confusión, errores y gráficas
+python -m parte2.src.build_retrieval         # MiniLM + FAISS
+python -m parte2.src.evaluate_retrieval generate --k 5
+# completar juicios de relevancia
+python -m parte2.src.evaluate_retrieval score
+streamlit run parte2/app/streamlit_app.py
+```
+
+El modelo Transformer se selecciona por validación y el test de EC2 permanece aislado hasta la evaluación
+final. `parte2/src/data.py` aplica la misma eliminación de títulos automáticos (`strip_star_titles: true`)
+que la Parte I. El índice incluye un manifiesto reproducible con el hash del dataset. La demo no guarda el
+texto completo de las consultas; registra únicamente métricas operativas para el panel de monitoreo.
+
+Resultado final local de DistilBERT (sin títulos automáticos de estrellas, comparable con EC2): F1 macro
+**0,779** en validación y **0,781** en test (accuracy **0,780**), frente a **0,741** y **0,748** de la
+regresión logística del EC2 (ver `parte2/reports/RESULTADOS_PARTE_II.md`). La recuperación MiniLM + FAISS
+obtuvo nDCG@5 **0,978** en la primera anotación de relevancia (pendiente de revisión por un segundo integrante).

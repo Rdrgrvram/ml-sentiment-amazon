@@ -1,0 +1,48 @@
+seed: 42
+
+data:
+  path: data/electronics_50k.parquet
+  split_file: data/split.csv
+  text_col: review
+  label_col: label
+  rating_col: rating
+  strip_star_titles: true
+  validation_size_within_train: 0.20
+
+transformer:
+  model_name: distilbert-base-uncased
+  output_dir: parte2/models/transformer
+  max_length: 256
+  epochs: 2
+  train_batch_size: 32
+  eval_batch_size: 64
+  learning_rate: 0.00002
+  weight_decay: 0.01
+  early_stopping_patience: 2
+
+retrieval:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  embeddings_path: parte2/models/retrieval/review_embeddings.npy
+  index_path: parte2/models/retrieval/reviews.faiss
+  metadata_path: parte2/models/retrieval/metadata.parquet
+  manifest_path: parte2/models/retrieval/index_manifest.json
+  batch_size: 128
+  max_chars: 2000
+  default_k: 5
+
+evaluation:
+  queries_path: parte2/evaluation/queries.yaml
+  judgments_path: parte2/evaluation/relevance_judgments.csv
+  first_pass_labels_path: parte2/evaluation/first_pass_labels.yaml
+  retrieval_metrics_path: parte2/reports/retrieval_metrics.json
+
+monitoring:
+  events_path: parte2/logs/inference_events.jsonl
+  low_confidence_threshold: 0.55
+  low_similarity_threshold: 0.35
+  latency_alert_ms: 1500
+
+mlflow:
+  enabled: true
+  tracking_uri: file:parte2/mlruns
+  experiment_name: sentiment-amazon-parte2

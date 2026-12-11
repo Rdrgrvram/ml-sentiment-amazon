@@ -8,3 +8,5 @@ notebooks/data/
 # embeddings de la Parte II (pesados)
 data/*.npy
 catboost_info/
+colab_*.zip
+roberta_resultados.zip

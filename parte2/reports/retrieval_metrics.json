@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "minilm_faiss": {
+      "precision_at_k": 0.9667,
+      "reciprocal_rank": 1.0,
+      "ndcg_at_k": 0.9784,
+      "average_precision_at_k": 0.9906
+    },
+    "tfidf": {
+      "precision_at_k": 0.8,
+      "reciprocal_rank": 0.9167,
+      "ndcg_at_k": 0.8033,
+      "average_precision_at_k": 0.8758
+    }
+  },
+  "queries": 12,
+  "judgment_scale": "0=no relevante, 1=parcial, 2=relevante"
+}

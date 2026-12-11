@@ -1,0 +1,13 @@
+queries:
+  - {id: q01, text: "battery dies fast"}
+  - {id: q02, text: "does not hold a charge"}
+  - {id: q03, text: "great sound quality for the price"}
+  - {id: q04, text: "stopped working after a month"}
+  - {id: q05, text: "easy to set up"}
+  - {id: q06, text: "bluetooth keeps disconnecting"}
+  - {id: q07, text: "screen is too dim"}
+  - {id: q08, text: "cable broke quickly"}
+  - {id: q09, text: "fast shipping and well packaged"}
+  - {id: q10, text: "overheats while charging"}
+  - {id: q11, text: "comfortable headphones for long use"}
+  - {id: q12, text: "remote control does not work"}

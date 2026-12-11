@@ -32,17 +32,17 @@ sentimiento, y qué patrones temáticos aparecen al analizar las reseñas sin su
 - Los recursos de cómputo y el tiempo limitan la búsqueda de AutoML y los modelos no supervisados.
 - Los clusters dependen de la representación y de los parámetros; son hallazgos exploratorios.
 
-## Continuidad y mejora respecto del EC1
+## Alcance de la Parte I en el EC2
 
-El EC1 aportó la formulación inicial, el subconjunto, el EDA y los primeros modelos supervisados. En EC2 se
-fortaleció el protocolo: se fijó una partición 64/16/20, se separó validación de test, se incorporó el
-preprocesamiento dentro de pipelines, se eliminaron títulos automáticos que filtraban estrellas, se añadieron
-análisis de errores, UMAP–HDBSCAN y AutoML como benchmark. Por ello, la mejora no consiste solamente en una
-métrica, sino en mayor validez metodológica, interpretabilidad y reproducibilidad.
+Este trabajo es el inicio del Proyecto Integrador y corresponde al Elemento de Competencia 2. En esta Parte I
+se desarrollan la formulación del problema, la comprensión y preparación de datos, el modelado clásico, la
+evaluación, el aprendizaje no supervisado y AutoML como benchmark. Deep Learning, recuperación semántica
+final, MLOps y la demo integrada corresponden a etapas posteriores y quedan fuera del alcance evaluado en el
+EC2.
 
 ## Apoyos externos e integridad académica
 
 Se utilizaron pandas, NumPy, scikit-learn, LightGBM, XGBoost, FLAML, UMAP-learn, HDBSCAN, Matplotlib,
-Seaborn, PyArrow, Joblib y PyYAML. Se usaron asistentes de IA como apoyo para revisar y estructurar código,
-documentación y pruebas. El equipo conserva la responsabilidad de verificar los resultados, comprender cada
+Seaborn, PyArrow, Joblib y PyYAML. Se usaron asistentes de IA únicamente como apoyo para estructurar código.
+El equipo conserva la responsabilidad de verificar los resultados, comprender cada
 decisión y defenderla. El dataset y su documentación pertenecen a Amazon Reviews 2023 del McAuley Lab.

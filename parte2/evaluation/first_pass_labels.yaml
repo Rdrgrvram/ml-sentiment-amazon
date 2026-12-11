@@ -1,0 +1,39 @@
+# Primera anotación de relevancia preparada para revisión del equipo.
+# Cada lista corresponde a ranks 1..5. Escala: 0=no relevante, 1=parcial, 2=relevante.
+labels:
+  q01:
+    minilm_faiss: [2, 2, 2, 2, 2]
+    tfidf: [2, 2, 2, 2, 1]
+  q02:
+    minilm_faiss: [2, 2, 2, 2, 2]
+    tfidf: [2, 2, 2, 2, 2]
+  q03:
+    minilm_faiss: [2, 2, 2, 2, 2]
+    tfidf: [1, 1, 1, 2, 2]
+  q04:
+    minilm_faiss: [2, 2, 2, 2, 2]
+    tfidf: [2, 2, 2, 2, 2]
+  q05:
+    minilm_faiss: [2, 2, 2, 2, 2]
+    tfidf: [2, 2, 2, 2, 2]
+  q06:
+    minilm_faiss: [2, 2, 2, 2, 2]
+    tfidf: [1, 0, 2, 0, 0]
+  q07:
+    minilm_faiss: [2, 2, 2, 2, 0]
+    tfidf: [0, 2, 0, 0, 2]
+  q08:
+    minilm_faiss: [1, 2, 0, 2, 2]
+    tfidf: [1, 2, 1, 2, 2]
+  q09:
+    minilm_faiss: [1, 1, 1, 1, 1]
+    tfidf: [1, 1, 1, 1, 2]
+  q10:
+    minilm_faiss: [2, 2, 2, 1, 1]
+    tfidf: [0, 1, 2, 0, 1]
+  q11:
+    minilm_faiss: [2, 1, 2, 1, 1]
+    tfidf: [1, 2, 0, 2, 1]
+  q12:
+    minilm_faiss: [2, 2, 2, 2, 2]
+    tfidf: [1, 0, 0, 2, 0]

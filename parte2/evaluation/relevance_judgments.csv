@@ -1,0 +1,121 @@
+query_id,query,method,rank,row_id,review,relevance
+q01,battery dies fast,minilm_faiss,1,7892,"OK. Nice, but battery keeps dying",2
+q01,battery dies fast,minilm_faiss,2,7856,Weak battery. Does not last very long before recharge,2
+q01,battery dies fast,minilm_faiss,3,38794,Horrible battery  life. They die in less than 5 hrs,2
+q01,battery dies fast,minilm_faiss,4,26714,Battery  issues. After 2 years it can't  keep  the charge,2
+q01,battery dies fast,minilm_faiss,5,6976,Dead battery. Did not work,2
+q01,battery dies fast,tfidf,1,16524,innacurate. doesnt accurately show charge level- i check but then battery dies,2
+q01,battery dies fast,tfidf,2,24743,"Pass, not a good buy. This versions battery dies so quick! Colors are great but it doesn't even last a week",2
+q01,battery dies fast,tfidf,3,35488,"lasted about a year, now it's dead.. I really liked this watch a lot but you gotta factor in the battery life bc when the battery dies the watch is finished. Stopped charging, period.. face is black I tried all the tricks out there to see if it would wake up again but it didn't. RIP little guy .. sorry to see you go so fast",2
+q01,battery dies fast,tfidf,4,25439,Battery dies using phone while charging. It’s long and nice but can’t use phone while charging cuz it will still die. It just doesn’t charge while d phone is in use while charging so always hav to leave it charging without interruption,2
+q01,battery dies fast,tfidf,5,49995,"great case, it's so useful and keeps my phone .... great case, it's so useful and keeps my phone charged all day, once the case battery dies then your phone batter takes over, I have also tried it w/o the case and it has not damaged my iphone's battery whatsoever. Very pleased with my purchase",1
+q02,does not hold a charge,minilm_faiss,1,39875,Does not hold charge. Flimsy and does not hold charge,2
+q02,does not hold a charge,minilm_faiss,2,9241,Not very loud doesn’t hold a charge. Doesn’t hold a charge,2
+q02,does not hold a charge,minilm_faiss,3,37707,Does not hold a charge.. Purchased this product to aid in caregiving. But the battery doesn't last as advertised,2
+q02,does not hold a charge,minilm_faiss,4,28730,"Does not hold a charge. Didn't use until after the window to return had closed, besides originally testing out.  When originally opened sound quality  was not as crisp with the bluetooth.  Otherwise it was ok while trying for maybe 5 min.  Then when I went to actually start  using it a month later it wouldn't hold a charge at all. A few times it worked for a few minutes and died, but most of the time it didn't  work at all. complete waste of money",2
+q02,does not hold a charge,minilm_faiss,5,11358,No longer holds a charge but good for the money in the short term.. At first the speaker was awesome but now it is no longer holding a charge.  When I plug it in the red light doesn't want to stay on and when I finally get it at an angle it will charge at it doesn't hold the charge for more than 5 minutes.  Now I give the three stars because it worked for 2 months before we had this issue and it doesn't seem to be occurring often,2
+q02,does not hold a charge,tfidf,1,39875,Does not hold charge. Flimsy and does not hold charge,2
+q02,does not hold a charge,tfidf,2,6968,One Star. Case does not hold a charge,2
+q02,does not hold a charge,tfidf,3,4358,One Star. Does not hold a charge for very long,2
+q02,does not hold a charge,tfidf,4,15139,Dies not hold charge. Received but did not hold a charge either battery or adaptor... have to return;(,2
+q02,does not hold a charge,tfidf,5,20295,Poor quality and didn't hold charge. Poor quality and will not hold charge,2
+q03,great sound quality for the price,minilm_faiss,1,14867,Great sound for the price.. Sound is very good,2
+q03,great sound quality for the price,minilm_faiss,2,29815,Excellent sound quality. Excellent sound quality,2
+q03,great sound quality for the price,minilm_faiss,3,14955,Great sound for price!. Gave this to my wife as a gift and she loves it! She says sound quality is good (could be better). She also likes how it looks,2
+q03,great sound quality for the price,minilm_faiss,4,8010,Great sound. Very good sound quality st a reasonable price,2
+q03,great sound quality for the price,minilm_faiss,5,49375,Sound s great.. Great for the price,2
+q03,great sound quality for the price,tfidf,1,23912,Good to go. Great quality for the price,1
+q03,great sound quality for the price,tfidf,2,47471,Good headphones for the price. Decent quality for the price,1
+q03,great sound quality for the price,tfidf,3,47680,Great quality for the price. Good value,1
+q03,great sound quality for the price,tfidf,4,35902,Great sound quality. Great sound quality and it looks sharp,2
+q03,great sound quality for the price,tfidf,5,49938,"not great sound!. It's okay for the price, not great sound !",2
+q04,stopped working after a month,minilm_faiss,1,6373,Stopped working after 2 months.. Stopped working after two months,2
+q04,stopped working after a month,minilm_faiss,2,45470,Stopped working after a month. It stopped working after a month. Shop around,2
+q04,stopped working after a month,minilm_faiss,3,31381,stopped working after 4 months. Worked for 4 months then stopped,2
+q04,stopped working after a month,minilm_faiss,4,7237,Stopped working after a few months!. Stopped working!,2
+q04,stopped working after a month,minilm_faiss,5,36481,stopped working. stopped working after a 8 months!,2
+q04,stopped working after a month,tfidf,1,45470,Stopped working after a month. It stopped working after a month. Shop around,2
+q04,stopped working after a month,tfidf,2,46750,One Star. Stopped working after a month,2
+q04,stopped working after a month,tfidf,3,5311,Stopped working after 1 month of light use. Worked great until stopped working after first month,2
+q04,stopped working after a month,tfidf,4,43642,Sucks. Quit working after a month,2
+q04,stopped working after a month,tfidf,5,37531,Stopped working after a month or so. This cable worked great until it didn’t. It stopped working after a month or so,2
+q05,easy to set up,minilm_faiss,1,37630,Easy. It works - easy set up,2
+q05,easy to set up,minilm_faiss,2,35695,Easy set up. Easy to understand instructions.  Perfect replacement for my lost one,2
+q05,easy to set up,minilm_faiss,3,1357,Easy setup. I don't know much about this type of thing. But I have found this easy to set up and use,2
+q05,easy to set up,minilm_faiss,4,38354,"Easy to set up.. Easy to set up, actually it sets itself up. Very easy to use with lots of viewing choices",2
+q05,easy to set up,minilm_faiss,5,672,Very easy to set up.. Very easy to install. The quality is excellent for the price of the system!,2
+q05,easy to set up,tfidf,1,25102,Easy to set up in 2 minutes.. Easy to set up and great access to programs,2
+q05,easy to set up,tfidf,2,25572,works good. easy to set up,2
+q05,easy to set up,tfidf,3,40867,"👍. Easy to set up, great picture",2
+q05,easy to set up,tfidf,4,22948,"so good. Easy to set-up. So far, so good.  Easy to set-up",2
+q05,easy to set up,tfidf,5,11196,Good value. Simple and easy to set up,2
+q06,bluetooth keeps disconnecting,minilm_faiss,1,7316,"Crappy Bluetooth connection. Constantly disconnect, battery doesn’t last long (less then 1-2 hours)",2
+q06,bluetooth keeps disconnecting,minilm_faiss,2,32233,Cannot always reconnect after out of range. Loses connection to my LG bluetooth earbuds when I go out of range and cannot reconnect when I come back have to reboot the computer.  Running Windows 8.1,2
+q06,bluetooth keeps disconnecting,minilm_faiss,3,6891,"Bluetooth doesn't work right. Bought these a few weeks ago, started off fine but all of a sudden Bluetooth will disconnect and then a few seconds later reconnect. So they work but every so often I have to go back to my phone to hit play to continue to what I was listening to which is very annoying on a long commute",2
+q06,bluetooth keeps disconnecting,minilm_faiss,4,22673,Connection problems. There hard to connect to my Bluetooth,2
+q06,bluetooth keeps disconnecting,minilm_faiss,5,12391,"Bluetooth connection issues. Acoustic qualities are great, but sometimes it has issues maintaining a Bluetooth connection and sometimes drops randomly forcing me to re-pair it using the the device of power cycling the headphones. For a couple hundred dollars, I expect the connection to be maintained",2
+q06,bluetooth keeps disconnecting,tfidf,1,34166,Cutting Off. Keeps disconnecting!,1
+q06,bluetooth keeps disconnecting,tfidf,2,14326,"keeps disconnecting from network. this is such a pain in the rear because it keeps disconnecting from Alexa and the internet, and it takes forever and multiple tries to get it to work again.  Updated - now it won’t connect at all. Useless",0
+q06,bluetooth keeps disconnecting,tfidf,3,34772,"Subwoofer disconnects from bluetooth and won't reconnect, company unresponsive. The subwoofer keeps disconnecting from the speakers, now won't reconnect at all.  Waste of money",2
+q06,bluetooth keeps disconnecting,tfidf,4,41465,"Repeatedly disconnecting, pretty disappointed with product. Keeps disconnecting from my iPhone.  Also doesn’t really feel like it’s locked into the iPhone lightning charger port, and it’s so loose that it falls out sometimes. Will need to get new ones and definitely won’t be buying from this brand again",0
+q06,bluetooth keeps disconnecting,tfidf,5,26824,"Cheap!!. I'm not very please with this iPad case.  It's so cheap!  The cover keeps disconnecting from the back plastic panel.  Also, it does not fold up like it shows it should to hold the iPad in an upright position.  I wouldn't recommend this product to anyone",0
+q07,screen is too dim,minilm_faiss,1,49310,"Small, flimsy, causes display to dim (light sensor too close).  Other options better. I thought these would work out great.  Sounded great.  Peeled off the sticky tab and it was a bit difficult to line it up.  Okay so once I did, the display on the computer went dimmer.  This was't a laptop.  Desktop.  Guess the light sensor array was close to the camera.  Makes sense that it would be.  So off it came.  Tried to close the lens cap and it was okay and blacked out the camera ... but I don't need a dimmer display.  There are other options available",2
+q07,screen is too dim,minilm_faiss,2,889,Brightness issues. Easy application but it appears that it reduces the brightness of the screen and I have my brightness turned all the way up,2
+q07,screen is too dim,minilm_faiss,3,22958,"Screen is too dim - unusable. This is a well made unit, install was simple though the single DIN chassis is pretty deep so depending on your car wiring may be crowded. Only one USB port, which must be used by a smart phone if you want Android Auto or Carplay is puzzling, even the cheaper Sony models in the line have two ports. Screen resolution is low but it works fine, touch screen is responsive enough. The critical failure here is the dim screen and no brightness control, in my car I can barely see the screen on a bright day, put on some sunglasses and it's useless. Looks great at night or in the garage, can't figure out why Sony didn't give us control of the screen.  There is a dimmer control but it's only for night mode, meaning it makes the screen even darker",2
+q07,screen is too dim,minilm_faiss,4,8602,Don’t waste you time. The screen is very very dull. The brightness will not turn up,2
+q07,screen is too dim,minilm_faiss,5,15355,Picture is always way too bright and there are no brightness controls. Picture is always way too bright and there are no brightness controls,0
+q07,screen is too dim,tfidf,1,41629,Echo show. Screen is too small,0
+q07,screen is too dim,tfidf,2,2351,It's not really great. The night mode is too dim. Bought this for use in the bedroom as an alarm clock.  It's not really great.  The night mode is too dim. I'd like the night mode to just show the time in a massive font.  The sound quality is great,2
+q07,screen is too dim,tfidf,3,31752,"Too Dim. I got these to put in my boys' bunks to provide a little light at night. They were just too dim to be of any use. On stairs, they mark the step but don't really illuminate it",0
+q07,screen is too dim,tfidf,4,18701,1 hour limit. After about 1 hour the light's are too dim to make a difference,0
+q07,screen is too dim,tfidf,5,35388,The clock feature is to dim and turning it up all the way does nothing.. It is as good as using the regular eco.  The clock feature on this is too dim you can not see it,2
+q08,cable broke quickly,minilm_faiss,1,36541,cable failed to work. cable failed to work,1
+q08,cable broke quickly,minilm_faiss,2,28863,"Cable broke. Unfortunately they are cheaply made, the cable on one side broke briefly after purchasing. Wouldn't recommend this",2
+q08,cable broke quickly,minilm_faiss,3,44979,Tough cable.. Been using this for some time. Still holding up,0
+q08,cable broke quickly,minilm_faiss,4,18591,Breaks quickly. All three cables stopped working after only a few weeks of use.  I won't buy these again,2
+q08,cable broke quickly,minilm_faiss,5,21913,Wires break. Wires broke shortly after buying,2
+q08,cable broke quickly,tfidf,1,9134,Two Stars. cheaply made.  broke quickly,1
+q08,cable broke quickly,tfidf,2,19678,Book Bag. Charging cable broke on the first use,2
+q08,cable broke quickly,tfidf,3,32603,Broke quickly. Not made very durable. Broke in first week,1
+q08,cable broke quickly,tfidf,4,28863,"Cable broke. Unfortunately they are cheaply made, the cable on one side broke briefly after purchasing. Wouldn't recommend this",2
+q08,cable broke quickly,tfidf,5,21977,Broke after the first few days. This cable broke and would not work after just a few days.  Returned for refund,2
+q09,fast shipping and well packaged,minilm_faiss,1,29873,Fast shipping. A little fragile for daily use,1
+q09,fast shipping and well packaged,minilm_faiss,2,34161,"Very pleased. Product as describe, high quality, fast shipping.. Very pleased. Product as describe, high quality, fast shipping",1
+q09,fast shipping and well packaged,minilm_faiss,3,25891,Fast delivery. Everything in this delivery is what I expected.  Thank you for a fast delivery and to your word,1
+q09,fast shipping and well packaged,minilm_faiss,4,30085,Fast shipping and great looking product. Beautiful color in person. Product is nice and shipping was great,1
+q09,fast shipping and well packaged,minilm_faiss,5,23927,"Fast shipping; product as described. Good price & value.. Fast shipping; product as described. Good price & value.  Great for travel, beach etc",1
+q09,fast shipping and well packaged,tfidf,1,1650,Five Stars. perfect replacement. Fast shipping and good price,1
+q09,fast shipping and well packaged,tfidf,2,34129,Great!. Perfect! Fast shipping!,1
+q09,fast shipping and well packaged,tfidf,3,33802,Fast memory. Fast shipping. Fast install.. Fast memory. Fast shipping. Fast install. Cant get much better than that,1
+q09,fast shipping and well packaged,tfidf,4,23088,Love. Great product Fast shipping,1
+q09,fast shipping and well packaged,tfidf,5,23473,Gaviscon. I have very bad reflux at night one Gaviscon and no problems. Arrived on time and well packaged,2
+q10,overheats while charging,minilm_faiss,1,22830,Overheated!. The cord overheated and started smoking while charging my phone. I unplugged before there was any damage to the phone,2
+q10,overheats while charging,minilm_faiss,2,42052,"Find a better product. I month 2 days after I received charger,  it is overheating!  It is plugged into a power strip with a surge protector.  Should have been fine but it's not worth Anything because it not charging and overheating.  Can't return it to days too late.  I advise you not to buy it",2
+q10,overheats while charging,minilm_faiss,3,10866,"Overheat, flicker not happy. I got these do to the review and the first cable with in 2 days started to flicker charging. The second one is overheating and my phone is only at 46%",2
+q10,overheats while charging,minilm_faiss,4,16232,Overheated. Overheated with light up mouse and keyboard,1
+q10,overheats while charging,minilm_faiss,5,21616,"overheat. I was looking for a good quality headphone that falls under my budget and this appears to be the right choice. I am not sure whether the problem was with the item that was received by me or the product is like this.  Just after 5 minutes of usage the headphone gets heated and the heat is so much that after that user need to remove it immediately or there would be burning sensation in the ear. Initially I thought it was my doubt, but then I asked one of friend to test it and guess what he also gave the same feedback. I really don't know how come this product got 3+ stars in previous reviews",1
+q10,overheats while charging,tfidf,1,22032,Love the long cords. Makes it easy to use while charging,0
+q10,overheats while charging,tfidf,2,25439,Battery dies using phone while charging. It’s long and nice but can’t use phone while charging cuz it will still die. It just doesn’t charge while d phone is in use while charging so always hav to leave it charging without interruption,1
+q10,overheats while charging,tfidf,3,11913,Do not recommend. Disliked...the cord burnt into the fan while charging,2
+q10,overheats while charging,tfidf,4,8044,Great cable. Perfect size if u like use your phone while charging!!,0
+q10,overheats while charging,tfidf,5,44029,"Batteries corroded while charging. There are a few problems with these batteries: 1. They are just slightly bigger than normal batteries so they wouldn't fit into my sister's XBOX controller 2. They all corroded while charging 3. The charger makes a scary electric ""buzzing"" sound while charging",1
+q11,comfortable headphones for long use,minilm_faiss,1,11245,"Very comfortable for long periods. My job entails wearing headphones for hours at a time so I NEED really comfortable headphones. These are VERY comfortable. My ears do not hurt when I wear them for 3+ hours at a time, unlike other pairs I have tried. They are also really good at blocking out other sounds, which for me is important because I need to be able to concentrate on what I'm listening to. You can't beat them for the price. I've tried cheaper pairs and they weren't nearly as good. I think these stack up nicely to the more expensive pairs",2
+q11,comfortable headphones for long use,minilm_faiss,2,34027,"So comfortable!. I like to wear these bone conduction headphones because they’re lightweight, comfortable, and the sound quality is great. I highly recommend them. Great product at a great price!",1
+q11,comfortable headphones for long use,minilm_faiss,3,20475,"Not comfortable for long term wear, short range.. The range on these is way less than my other bluetooth items. The sharp edges dig into the side of my head and where they rest on my ears leaves a red mark after 20 minutes of wear. I was hoping to be able to use these at work, but there is no way I could wear these for hours at a time. Also- these are different from regular headphones in that they leave your ears open for other noises. It feels weird at first until you get used to not having them in your ear canals",2
+q11,comfortable headphones for long use,minilm_faiss,4,13181,"Pretty comfortable and sounded good for the price, but stopped working properly after about 4 months. After a few months, sound started coming out of only the left ear. It's not 100% impossible that I broke them somehow, but all I do is wear them and when I'm not wearing them they're sitting on my desk. I don't even take the headphones out. I don't think headphones should be that fragile. Maybe I got a rare defective pair, or maybe this is a common issue? I don't know.  If my case was a fluke, though, go ahead and get these, because I liked them until they stopped working",1
+q11,comfortable headphones for long use,minilm_faiss,5,39298,Best headphones I've ever owned!. These are so comfortable and the sound is amazing! They are a little big and you cannot adjust the size but they are my go-to headphones,1
+q11,comfortable headphones for long use,tfidf,1,48764,It is not good for long use.. It is not good for long use,1
+q11,comfortable headphones for long use,tfidf,2,39676,Good sound quality.  Poor comfort.. Sound quality is very good for the price.  These are NOT comfortable headphones.  The ear fatigue is real,2
+q11,comfortable headphones for long use,tfidf,3,45259,Five Stars. great headphones for kids!!,0
+q11,comfortable headphones for long use,tfidf,4,35845,Good. Great headphones for under a $100. Comfortable and very good sound quality,2
+q11,comfortable headphones for long use,tfidf,5,47471,Good headphones for the price. Decent quality for the price,1
+q12,remote control does not work,minilm_faiss,1,44475,Why doesn't the remote control work??. The remote doesn't work,2
+q12,remote control does not work,minilm_faiss,2,22602,Remote control didn't work well. The remote control had to be placed right in front of the box to work.  Kind of defeats the purpose of having a remote control.  Even tried a new set of batteries but still had the same result,2
+q12,remote control does not work,minilm_faiss,3,22210,Did not work. Remote did not work on tv,2
+q12,remote control does not work,minilm_faiss,4,22252,Bad remote. The remote quit working,2
+q12,remote control does not work,minilm_faiss,5,14012,"Remote doesn't work. We love this. However, the remote does not work. Seems like it is a common problem; however, if you send your remote back, they will give you a new one free of charge - from what I've heard",2
+q12,remote control does not work,tfidf,1,35218,Remote control. Great value for the price,1
+q12,remote control does not work,tfidf,2,5335,Does not work. Does not work,0
+q12,remote control does not work,tfidf,3,26541,Does not work. Does not Work,0
+q12,remote control does not work,tfidf,4,44475,Why doesn't the remote control work??. The remote doesn't work,2
+q12,remote control does not work,tfidf,5,22721,"This product does NOT work.. Terrible, it does NOT work",0

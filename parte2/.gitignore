@@ -1,0 +1,6 @@
+models/
+mlruns/
+logs/*.jsonl
+reports/smoke_*.json
+__pycache__/
+.pytest_cache/
